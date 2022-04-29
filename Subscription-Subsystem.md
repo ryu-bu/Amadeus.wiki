@@ -48,5 +48,6 @@ c4561cc6 - 7 b33 - 48 f9 - b121 - 1 b9aa51f2772 {
 ```
 Enricher data consumer is an independent program that has a kafka consumer subscribed to the enriched-data topic. When receiving an enriched topic, it sends the gig notification to all the push token owners in the follower field in the key. 
 
-![kafka](https://user-images.githubusercontent.com/55998466/166081411-4b09ef54-a3dd-4a45-b976-888eec95986e.png)
+
+![kafka](https://user-images.githubusercontent.com/55998466/166081452-fc2a9fa2-cfab-4d58-b03e-c3a44fc7c758.jpg)
 
