@@ -29,3 +29,7 @@ database handler endpoints are as follow:
 
 ![Untitled Diagram](https://user-images.githubusercontent.com/55998466/166082269-07d38306-1d37-4b9e-923d-a209bb9aaad0.jpg)
 
+## JWT Flow
+
+![jwtflow](https://user-images.githubusercontent.com/55998466/166082638-ae8f15a2-ee63-458d-81a9-bf5b970dd579.jpg)
+
