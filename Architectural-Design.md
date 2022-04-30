@@ -27,5 +27,5 @@ will be able to access the various features of the application, including a map,
 profile, a profile search page, and a messages page. 
 
 
-![PDR_sys_arch](https://user-images.githubusercontent.com/55998466/166081757-0d1940a4-9c52-47a6-a55c-d0f6209a5eee.jpg | width=100)
+![PDR_sys_arch](https://user-images.githubusercontent.com/55998466/166081757-0d1940a4-9c52-47a6-a55c-d0f6209a5eee.jpg)
 
