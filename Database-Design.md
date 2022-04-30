@@ -7,12 +7,23 @@ The login handler currently supports Google login. When a user logs in with thei
 Google account, it sends the user information to the handler. The handler verifies the user 
 by comparing the “aud” value against the Google Client ID in our backend configuration 
 to authenticate. 
-
+## Overview
 The database handler serves as an intermediary between the frontend and the 
 PostgreSQL database. The GET, POST, and DELETE API calls will retrieve, update, and 
 delete rows from the database, specifically in Users, GigPlayers, and Gigs tables. The 
 database handler endpoints are as follow:
 
+* /users
+    * GET returns all the users
+    * PUT updates the user table
+* /user/<id>
+    * GET returns one user specified by the id
+* /gigs
+    * GET returns all the gigs
+    * PUT updates both the gig and gigPlayer
+    * DELETE delete both the gigPlayer
+
+## Database Table Structure
 
 ![Untitled Diagram](https://user-images.githubusercontent.com/55998466/166082269-07d38306-1d37-4b9e-923d-a209bb9aaad0.jpg)
 
