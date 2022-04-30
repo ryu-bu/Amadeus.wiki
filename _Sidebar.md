@@ -2,7 +2,7 @@
 
 ### Introduction & Installation Instructions
 
-[Home Page](https://github.com/ryu-bu/Amadeus/wiki)
+[Project Overview](https://github.com/ryu-bu/Amadeus/wiki)
 
 [Installation Instructions](https://github.com/ryu-bu/Amadeus/wiki/Installation-Instructions-(Full))
 
@@ -11,6 +11,8 @@
 [Architectural Design](https://github.com/ryu-bu/Amadeus/wiki/Architectural-Design)
 
 [Backend Design](https://github.com/ryu-bu/Amadeus/wiki/Backend-Design)
+
+[User Interface Design & General Screenflow ](https://github.com/ryu-bu/Amadeus/wiki/User-Interface-Design-and-General-Screenflow)
 
 
 ### Subsystem Details
