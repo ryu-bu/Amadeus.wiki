@@ -23,6 +23,9 @@ Caching the messages locally also allows for the future iterations of the app to
 the user to brose messages while offline (a feature not available in the current version of 
 the application). A full overview of this system is depicted in the figures below.
 
+Chat rooms are able to be created with any user in the "discover" list in the messaging tab. This
+list is currently populated with all the users who currently exist in the users table.  
+
 ## Module Overview
 
 ![Untitled Diagram drawio](https://user-images.githubusercontent.com/26584635/166087520-27253ac6-29df-4640-b4b7-2054437f8e2f.png)
