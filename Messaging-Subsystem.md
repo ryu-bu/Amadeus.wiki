@@ -21,8 +21,19 @@ time of the message. Messages are cached on the user’s device once received us
 to reduce latency between the opening of a chat room and the displaying of messages. 
 Caching the messages locally also allows for the future iterations of the app to allow for 
 the user to brose messages while offline (a feature not available in the current version of 
-the application). A full overview of this system is depicted in the figure below.
+the application). A full overview of this system is depicted in the figures below.
 
-## System Image
+## Module Overview
+
+![Untitled Diagram drawio](https://user-images.githubusercontent.com/26584635/166087520-27253ac6-29df-4640-b4b7-2054437f8e2f.png)
+
+## System Logic Flow
 
 ![image](https://user-images.githubusercontent.com/55998466/166082919-76004e93-bb07-4f8d-b9e0-c666dbf9192d.png)
+
+## Utilized Packages
+
+firebase 9.6.10
+react-native-gifted-chat 0.9.11
+expo-sqlite 10.1.1
+axios 0.24.0
