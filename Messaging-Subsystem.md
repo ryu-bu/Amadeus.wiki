@@ -33,7 +33,7 @@ the application). A full overview of this system is depicted in the figures belo
 
 ## Utilized Packages
 
-firebase 9.6.10 
-react-native-gifted-chat 0.9.11 
-expo-sqlite 10.1.1 
-axios 0.24.0
+firebase 9.6.10  
+react-native-gifted-chat 0.9.11   
+expo-sqlite 10.1.1   
+axios 0.24.0  
